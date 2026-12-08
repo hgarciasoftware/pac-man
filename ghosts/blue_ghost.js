@@ -114,8 +114,11 @@ export function blueGhostCaughtPlayer() {
 }
 
 export function drawBlueGhost() {
-  ctx.fillStyle = '#00ffff';
-  ctx.fillRect(blueGhost.renderX * TILE_SIZE, blueGhost.renderY * TILE_SIZE, TILE_SIZE, TILE_SIZE);
+  const blueGhostImg = new Image();
+
+  blueGhostImg.src = 'pm_ghosts/blue_ghost.png';
+
+  ctx.drawImage(blueGhostImg, blueGhost.renderX * TILE_SIZE, blueGhost.renderY * TILE_SIZE, TILE_SIZE, TILE_SIZE);
 }
 
 export function resetBlueGhost() {

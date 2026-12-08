@@ -97,8 +97,11 @@ export function pinkGhostCaughtPlayer() {
 }
 
 export function drawPinkGhost() {
-  ctx.fillStyle = '#ffb8ff';
-  ctx.fillRect(pinkGhost.renderX * TILE_SIZE, pinkGhost.renderY * TILE_SIZE, TILE_SIZE, TILE_SIZE);
+  const pinkGhostImg = new Image();
+
+  pinkGhostImg.src = 'pm_ghosts/pink_ghost.png';
+
+  ctx.drawImage(pinkGhostImg, pinkGhost.renderX * TILE_SIZE, pinkGhost.renderY * TILE_SIZE, TILE_SIZE, TILE_SIZE);
 }
 
 export function resetPinkGhost() {
