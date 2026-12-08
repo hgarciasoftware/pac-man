@@ -115,8 +115,11 @@ export function redGhostCaughtPlayer() {
 //this is just temporary for testing purposes, can be replaced with 
 //code that provides that actual images for the red ghost
 export function drawRedGhost() {
-  ctx.fillStyle = isFrightened('red') ? '#ffffff' : '#ff0000';
-  ctx.fillRect(redGhost.renderX * TILE_SIZE, redGhost.renderY * TILE_SIZE, TILE_SIZE, TILE_SIZE);
+  const redGhostImg = new Image();
+
+  redGhostImg.src = 'pm_ghosts/red_ghost.png';
+
+  ctx.drawImage(redGhostImg, redGhost.renderX * TILE_SIZE, redGhost.renderY * TILE_SIZE, TILE_SIZE, TILE_SIZE);
 }
 
 export function resetRedGhost() {

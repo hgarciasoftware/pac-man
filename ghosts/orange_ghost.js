@@ -108,8 +108,11 @@ export function orangeGhostCaughtPlayer() {
 }
 
 export function drawOrangeGhost() {
-  ctx.fillStyle = isFrightened('orange') ? '#ffffff' : '#ffb852';
-  ctx.fillRect(orangeGhost.renderX * TILE_SIZE, orangeGhost.renderY * TILE_SIZE, TILE_SIZE, TILE_SIZE);
+  const orangeGhostImg = new Image();
+
+  orangeGhostImg.src = 'pm_ghosts/orange_ghost.png';
+
+  ctx.drawImage(orangeGhostImg, orangeGhost.renderX * TILE_SIZE, orangeGhost.renderY * TILE_SIZE, TILE_SIZE, TILE_SIZE);
 }
 
 export function resetOrangeGhost() {
